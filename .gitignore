@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
